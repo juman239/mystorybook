@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Daily Pages</title>
+    
+    <!-- Tailwind CSS for rapid styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Beautiful fonts for a storybook feel -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Lora:wght@400;500&display=swap" rel="stylesheet">
+    
+    <style>
+        /* Custom aesthetics */
+        body {
+            /* Light cream/parchment background for a vintage feel */
+            background-color: #fdfaf5; 
+            background-image: url('https://www.transparenttextures.com/patterns/p6.png');
+        }
+        
+        .font-title { font-family: 'Playfair Display', serif; }
+        .font-body { font-family: 'Lora', serif; }
+        
+        /* Vintage Polaroid card effect for past stories */
+        .polaroid {
+            background: white;
+            padding: 10px 10px 40px 10px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1), 0 1px 3px rgba(0,0,0,0.08);
+            transform: rotate(-2deg);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .polaroid:hover {
+            transform: rotate(0deg) scale(1.02);
+            box-shadow: 0 10px 15px rgba(0,0,0,0.1);
+        }
+        .polaroid-alt {
+            transform: rotate(3deg);
+        }
+
+        /* Define the flower colors */
+        .flower-main { fill: #fecdd3; /* rose-200 */ }
+        .flower-accent { fill: #fda4af; /* rose-300 */ }
+        .flower-stem { fill: #059669; /* emerald-600 */ }
+    </style>
+</head>
+<body class="min-h-screen text-gray-800 font-body p-4 md:p-8">
+    <div class="max-w-3xl mx-auto">
+        
+        <!-- Header -->
+        <header class="text-center mb-12 mt-8">
+            <h1 class="text-4xl md:text-5xl font-title text-rose-800 mb-3">Our Daily Pages</h1>
+            <p class="text-gray-500 italic">A new chapter, every single day.</p>
+        </header>
+
+        <!-- Today's Story (Main Card) -->
+        <article class="bg-white rounded-sm shadow-md p-8 md:p-12 mb-16 relative">
+            
+            <!-- --- FLORAL BORDERS (Using SVGs) --- -->
+            <!-- Top Left Flower -->
+            <svg class="absolute top-2 left-2 w-16 h-16 opacity-80" viewBox="0 0 100 100">
+                <path class="flower-stem" d="M10,10 C20,30 40,30 50,20" stroke-width="2" fill="none"/>
+                <circle class="flower-main" cx="15" cy="15" r="10"/>
+                <circle class="flower-accent" cx="15" cy="15" r="4"/>
+                <path class="flower-stem" d="M30,10 C40,20 40,40 30,50" stroke-width="2" fill="none"/>
+                <circle class="flower-main" cx="35" cy="10" r="8"/>
+            </svg>
+
+            <!-- Bottom Right Flower -->
+            <svg class="absolute bottom-2 right-2 w-16 h-16 opacity-80" viewBox="0 0 100 100">
+                <path class="flower-stem" d="M90,90 C80,70 60,70 50,80" stroke-width="2" fill="none"/>
+                <circle class="flower-main" cx="85" cy="85" r="10"/>
+                <circle class="flower-accent" cx="85" cy="85" r="4"/>
+                <path class="flower-stem" d="M70,90 C60,80 60,60 70,50" stroke-width="2" fill="none"/>
+                <circle class="flower-main" cx="65" cy="90" r="8"/>
+            </svg>
+            <!-- --------------------------------- -->
+            
+            <h2 class="text-3xl font-title text-gray-900 mb-2 relative z-10">The Day We Met The Rain</h2>
+            <time class="text-sm text-gray-400 block mb-8 uppercase tracking-widest relative z-10">May 25, 2026</time>
+            
+            <div class="max-w-none text-lg leading-relaxed text-gray-700 space-y-6 relative z-10">
+                <p>This is where today's story will go. The font is chosen specifically to make reading on a screen feel as comfortable as reading a physical book.</p>
+                <p>For now, you can just edit this HTML file directly every time you want to add a new story for her to read. Because it uses Tailwind via a CDN, you don't have to install any complex software to see it working.</p>
+                <p>I love you more than words can say. Enjoy today's chapter.</p>
+            </div>
+        </article>
+
+        <!-- Previous Stories Archive -->
+        <h3 class="text-xl font-title text-rose-800 mb-6 border-b border-rose-200 pb-2">Previous Chapters</h3>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-8 mb-12">
+            
+            <!-- Story Card 1 -->
+            <a href="#" class="polaroid block cursor-pointer">
+                <div class="bg-rose-100 aspect-[4/3] w-full mb-3 flex items-center justify-center text-rose-300 overflow-hidden relative">
+                    <!-- Placeholder "Park" icon (you can add a flower SVG here too!) -->
+                    <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+                </div>
+                <h4 class="font-title text-center text-gray-800 text-lg">A Walk in the Park</h4>
+                <p class="text-xs text-center text-gray-500 mt-1">May 24, 2026</p>
+            </a>
+            
+             <!-- Story Card 2 -->
+            <a href="#" class="polaroid polaroid-alt block cursor-pointer">
+                <div class="bg-rose-50 aspect-[4/3] w-full mb-3 flex items-center justify-center text-rose-300 overflow-hidden relative">
+                    <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+                </div>
+                <h4 class="font-title text-center text-gray-800 text-lg">Coffee and Silence</h4>
+                <p class="text-xs text-center text-gray-500 mt-1">May 23, 2026</p>
+            </a>
+
+        </div>
+    </div>
+</body>
+</html>
